@@ -7,7 +7,7 @@ Traditionally breadboards are used for prototypes. They have two independent sid
 
 The A4 breadboard has two main sides: left and right. These sides have independent dual power rails 1 and 2, being 4 different power rails in total (VA1, VA2, VB1 and VB2). Rows from each side are interconnected, having a total of 4 connectors per row and 24 signal pins per connector. Up to 192 signals can be used in the A4 Breadboard, with the possibility of combining all of them in multiple ways, depending on the prototype needs.
 
-<img width="2482" height="1777" alt="BREADBOARD" src="https://github.com/user-attachments/assets/4cf20c1c-6a3e-4ccc-8295-b1b98f218a6b" />
+![BREADBOARD](https://github.com/user-attachments/assets/65fd280f-2539-47ef-8e1e-a186d5480f91)
 
 So what's the main differences with the rest of protoboard solutions in the market? Easy: following the ISO 216 standard for PCB sizes. This way PCB's can be stored and used with inexpensive commercial office products like folders, classifiers or even envelopes.
 
