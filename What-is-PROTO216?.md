@@ -17,4 +17,4 @@ The board shown here is the A4 Breadboard, in which you can install modules up t
 
 Even though PROTO216 is originally designed as a protoboard concept, it has its own pinout proposal to be compatible with multiple boards already available in the market. This pinout was defined to cover most of the signal requirements in any project.
 
-<img width="1654" height="1169" alt="PINOUT_DRAWINGS drawio" src="https://github.com/user-attachments/assets/78fb437b-e565-422b-b3b0-d435762c9cfd" />
+![PINOUT_DRAWINGS](https://github.com/user-attachments/assets/8dcd2643-ea83-4e2f-8a75-95a0bf1cd9d1)
