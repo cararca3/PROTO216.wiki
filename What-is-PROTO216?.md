@@ -3,7 +3,7 @@ PROTO216 is a concept of protoboard design based on ISO 216 standard. The purpos
 
 Traditionally breadboards are used for prototypes. They have two independent sides and connections are made using wires and jumpers. It's a cheap and easy solution to test new designs.
 
-<img width="1499" height="1321" alt="BREADBOARDcomparison" src="https://github.com/user-attachments/assets/1a98e9f5-f352-490b-8a1e-3225265273c8" />
+![BREADBOARDcomparison](https://github.com/user-attachments/assets/c627cd24-b354-405e-90ff-741f72faaae2)
 
 The A4 breadboard has two main sides: left and right. These sides have independent dual power rails 1 and 2, being 4 different power rails in total (VA1, VA2, VB1 and VB2). Rows from each side are interconnected, having a total of 4 connectors per row and 24 signal pins per connector. Up to 192 signals can be used in the A4 Breadboard, with the possibility of combining all of them in multiple ways, depending on the prototype needs.
 
